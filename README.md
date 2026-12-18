@@ -1,4 +1,4 @@
-### Daniel Elport
+### Hi, I'm Daniel 👋
 
 Backend and cloud engineer from Germany. Java, Spring Boot, AWS, Terraform.  
 Mostly backend, frontend when nobody is looking.  
